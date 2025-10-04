@@ -1,0 +1,38 @@
+h1{
+    color:green;
+}
+p{
+    font-style: italic;
+}
+.titulo{
+    color: red;
+    text-align: center;
+    font-size: 24px;
+}
+div{
+    margin: 15px;
+    padding: 10px;
+    border: 2px solid blue;
+    background: yellow;
+}
+#Unico{
+    color: blue;
+    font-weight: bold;
+    border: 3px solid red;
+}
+button{
+    background: green;
+    color: white;
+    border-radius: 15px;
+    padding: 12px 24px;
+}
+.borde-fondo{
+    border: solid black;
+    background: gray;
+}
+.borde-redondeado{
+    border-radius: 15px;
+}
+.sombra{
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+}
